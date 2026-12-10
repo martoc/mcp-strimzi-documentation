@@ -72,7 +72,7 @@ Add to your `.mcp.json` or global settings:
   "mcpServers": {
     "strimzi-docs": {
       "command": "docker",
-      "args": ["run", "-i", "--rm", "martoc/mcp-strimzi-documentation:latest"]
+      "args": ["run", "-i", "--rm", "ghcr.io/martoc/mcp-strimzi-documentation:latest"]
     }
   }
 }
